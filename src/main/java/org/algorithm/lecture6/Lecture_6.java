@@ -3,8 +3,7 @@ package org.algorithm.lecture6;
 public class Lecture_6 {
 
     static int fibonacci(int number) {
-        return (number < 2) ?  number :
-                fibonacci(number - 1) + fibonacci(number - 2);
+        return (number < 2) ? number : fibonacci(number - 1) + fibonacci(number - 2);
     }
 
     static int fibonacciRecursion(int number) {
@@ -59,6 +58,18 @@ public class Lecture_6 {
         while (j < right.length) {
             array[k++] = right[j++];
         }
+    }
+
+    static long factorial(int number) {
+        if (number < 2) {
+            System.out.println("factorial(" + number + ") = 1");
+            return 1;
+        }
+        long previous = factorial(number - 1);
+        long result = number * previous;
+        System.out.println("factorial(" + number + ") = " + number + " * factorial(" + (number - 1) + ") = "
+                + number + " * " + previous + " = " + result);
+        return result;
     }
 
 }

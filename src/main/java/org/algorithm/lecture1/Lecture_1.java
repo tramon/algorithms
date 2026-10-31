@@ -51,7 +51,6 @@ public class Lecture_1 {
                 break;
         }
 
-
         // ---- cycles
 
         int x = 0;

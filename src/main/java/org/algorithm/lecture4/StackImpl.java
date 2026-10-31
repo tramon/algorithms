@@ -26,7 +26,7 @@ public class StackImpl implements Stack {
 
     @Override
     public int peek() {
-        return array[numberOfElements -1];
+        return array[numberOfElements - 1];
     }
 
     @Override

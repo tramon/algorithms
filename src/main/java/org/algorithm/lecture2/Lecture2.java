@@ -1,5 +1,7 @@
 package org.algorithm.lecture2;
 
+import java.util.Arrays;
+
 public class Lecture2 {
 
 
@@ -22,13 +24,14 @@ public class Lecture2 {
         //another way to init an Array
         String[] seasons2  = new String[] {"Winter", "Spring", "Summer", "Autumn"};
 
+        // print all array elements into the console
         System.out.println();
         System.out.println("Seasons iterate:");
         for (int i = 0; i < 4; i++) {
             System.out.println(seasons[i]);
         }
 
-        float floatArray[][] = new float[3][4];
+        float[][] floatArray = new float[3][4];
 
         floatArray[0][0] = 1.0f;
         floatArray[0][1] = 2.0f;
@@ -43,7 +46,7 @@ public class Lecture2 {
         floatArray[2][2] = 11.0f;
         floatArray[2][3] = 12.0f;
 
-        float arrayName[][] = {
+        float[][] arrayName = {
                 { 0.5f, -2.8f, -1.0f, 23.45f },
                 { -2.3f, 0.4f, 10.5f, 0.8f },
                 { 12.5f, 10.4f, 5.4f, 3.56f }
@@ -59,7 +62,6 @@ public class Lecture2 {
         System.out.println();
         Lecture2.displayArray(myArray, "array name:");
 
-
         // copy an array
         int[] copiedArray  = new int[myArray.length];
         for (int i = 0; i < myArray.length; i++) {
@@ -68,14 +70,12 @@ public class Lecture2 {
 
         copyArray(myArray, copiedArray);
 
-
         // add elements
         int[] myArray3  = new int[100];
         int numElements = 0;
         numElements = addElement(myArray3, numElements, 5);
         numElements = addElement(myArray3, numElements, 10);
         displayArray(myArray3, "myArray3");
-
 
         // find Elements
         int[] myArray4  = new int[] {5, 7, 9, 10, 25};
@@ -86,7 +86,6 @@ public class Lecture2 {
         int[] myArray5  = new int[] {5, 7, 9, 10, 25};
         deleteElement(myArray5, 9);
         displayArray(myArray5, "myArray5");
-
 
     }
 
@@ -128,6 +127,5 @@ public class Lecture2 {
             }
         }
     }
-
 
 }

@@ -23,7 +23,7 @@ public class Lecture_7 {
             for (int i = h; i < array.length; i++) {
                 int tmp = array[i];
                 int j = i;
-                for (; j - h >= 0 && array[j - h] >= tmp; j = j -h) {
+                for (; j - h >= 0 && array[j - h] >= tmp; j = j - h) {
                     array[j] = array[j - h];
                 }
                 array[j] = tmp;
@@ -64,6 +64,5 @@ public class Lecture_7 {
         array[left] = array[right];
         array[right] = temp;
     }
-
 
 }

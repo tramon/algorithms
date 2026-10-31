@@ -23,13 +23,11 @@ public class Lecture_8 {
 
 
     public void traverse(Node node) {
-        if(node != null) {
+        if (node != null) {
             traverse(node.getLeft());
             System.out.print(node.getData() + " ");
             traverse(node.getRight());
         }
     }
-
-
 
 }

@@ -2,7 +2,7 @@ package org.algorithm.lecture1;
 
 public class B {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         A a1 = new A("a");
         A a2 = new A("a");
         if (a1 == a2) {

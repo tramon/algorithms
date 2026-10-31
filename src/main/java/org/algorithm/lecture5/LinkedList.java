@@ -34,9 +34,7 @@ public class LinkedList implements List {
         }
 
         Node current = first;
-
-        while (current.getNext() != null &&
-                current.getNext().getData() != data) {
+        while (current.getNext() != null && current.getNext().getData() != data) {
             current = current.getNext();
         }
 
