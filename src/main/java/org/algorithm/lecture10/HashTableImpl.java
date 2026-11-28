@@ -38,7 +38,10 @@ public class HashTableImpl implements HashTable {
         int bucketNumber = getBucketNumber(data);
         Node node = container[bucketNumber].find(data);
 
-        return (node == null) ? -1 : node.getData();
+        if (node == null) {
+            return -1;
+        }
+        return node.getData();
     }
 
     @Override
@@ -47,7 +50,10 @@ public class HashTableImpl implements HashTable {
 
         Node removed = container[bucketNumber].remove(data);
 
-        return (removed == null) ? -1 : removed.getData();
+        if (removed == null) {
+            return -1;
+        }
+        return removed.getData();
     }
 
     @Override
